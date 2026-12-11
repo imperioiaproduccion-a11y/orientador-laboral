@@ -12,7 +12,7 @@ Lecciones prácticas, genéricas, para buscar mejor. Añadir aquí lo nuevo que 
 
 ## Sumarios por día (obligatorio: no fiarse solo del buscador)
 
-- **BOP de Málaga**: `bopmalaga.es/index.php?fecha=DD-MM-AAAA` muestra el sumario de cada día. Revisar TODOS los días desde la última búsqueda (con Chrome: abrir la página, localizar los edictos de ayuntamientos con "bolsa", "convocatoria", "plaza", "monitor", "deportes", "juventud" y abrir "Ver edicto" para leer las bases). El buscador general y los agregadores se dejan fuera convocatorias.
+- **BOP de Málaga**: su sede web muestra el sumario de cada día por fecha. Revisar TODOS los días desde la última búsqueda (con Chrome: abrir la página, localizar los edictos de ayuntamientos con "bolsa", "convocatoria", "plaza", "monitor", "deportes", "juventud" y abrir "Ver edicto" para leer las bases). El buscador general y los agregadores se dejan fuera convocatorias.
 - **BOP de otras provincias**: mismo método con su sumario diario.
 - **BOJA**: revisar el sumario de la sección 2.2 "Oposiciones, concursos y otras convocatorias" de cada día, y las ofertas de empleo público de la Junta (procesos grandes de personal laboral, p. ej. monitores escolares o integración sociocultural), comprobando plazo y requisitos en la resolución.
 - **BOE**: sumario II.B de cada día.
@@ -35,7 +35,7 @@ Para cada provincia elegida, comprobar en cada búsqueda y reflejarlo en el info
 1. WebSearch para localizar y WebFetch para leer la página concreta.
 2. Si WebFetch no puede mostrar una página (error técnico de lectura), abrir la misma dirección con el **navegador integrado** y leer el texto de la página.
 3. Si el navegador del usuario (Chrome) no está conectado, usar el integrado; no insistir.
-4. **Fichas de ofertas del SAE**: el portal real es `saempleo.es/ags/candidaturas/lista-ofertas-publicas` (cada oferta tiene `detalle-oferta?ofertaId=...`). Las rutas antiguas de juntadeandalucia.es dan error 403 o páginas vacías. La ficha pública muestra tipo de contrato, jornada, vacantes y plazo sin necesidad de sesión; inscribirse sí exige demanda de empleo y sesión. Con Chrome conectado, abrir el enlace de la oferta desde el resumen de Andalucía Orienta (a veces se abre en pestaña nueva: pasar a ella).
+4. **Fichas de ofertas del SAE**: el portal real es la sección pública de ofertas del portal de empleo del SAE (cada oferta tiene su ficha de detalle). Las rutas antiguas del sitio de la Junta dan error 403 o páginas vacías. La ficha pública muestra tipo de contrato, jornada, vacantes y plazo sin necesidad de sesión; inscribirse sí exige demanda de empleo y sesión. Con Chrome conectado, abrir el enlace de la oferta desde el resumen de Andalucía Orienta (a veces se abre en pestaña nueva: pasar a ella).
 5. Si el portal oficial no permite el acceso (por ejemplo, páginas del SAE con error 403) o exige sesión del usuario, respetar esa restricción: no intentar sortearla; apuntar la oferta desde el resumen de Andalucía Orienta y decir al usuario qué comprobar en la ficha oficial con su usuario o Clave.
 6. PDFs de bases a veces no se pueden leer: decirlo y dar el enlace; no inventar jornada, plazo ni requisitos.
 7. Resultados de buscador genéricos devuelven mucho ruido (productos, tiendas): usar consultas con el nombre del organismo y el puesto.
