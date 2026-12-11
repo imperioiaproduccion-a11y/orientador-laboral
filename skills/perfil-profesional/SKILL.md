@@ -32,7 +32,7 @@ Guardar el perfil en `Orientador laboral/01-Perfil/perfil-laboral.md` (con varia
 
 Explicar a cada persona, en lenguaje sencillo, que el plugin funciona mejor si conecta su navegador, y que esto lo hace ella, no Claude, porque la extensión solo existe en su propio Chrome y con su cuenta:
 
-1. Abrir Chrome en su ordenador y entrar en claude.ai/chrome para añadir la extensión.
+1. Abrir Chrome en su ordenador y buscar la extensión de Claude para Chrome en la tienda de extensiones y añadirla.
 2. Iniciar sesión en la extensión con la misma cuenta de Claude (y la misma organización, si tiene varias) que usa en esta conversación.
 3. Reiniciar Chrome si es la primera vez, y dejarlo abierto con el ordenador encendido durante la búsqueda.
 
