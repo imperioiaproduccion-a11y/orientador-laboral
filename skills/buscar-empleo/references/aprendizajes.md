@@ -30,13 +30,13 @@ Para cada provincia elegida, comprobar en cada búsqueda y reflejarlo en el info
 - Un mismo puesto puede salir con jornada parcial y llamarse igual: no asumir jornada completa.
 - Puestos de ocio, monitor o dinamización pueden ser de distintas especialidades (ajedrez, tenis, música, tiempo libre): mirar la especialidad antes de decir que encaja.
 
-## Límites técnicos y cómo rodearlos (escalera de herramientas)
+## Herramientas de lectura y sus límites
 
 1. WebSearch para localizar y WebFetch para leer la página concreta.
-2. Si WebFetch falla en un sitio (error de cliente o bloqueo), abrir la misma dirección con el **navegador integrado** y leer el texto de la página.
+2. Si WebFetch no puede mostrar una página (error técnico de lectura), abrir la misma dirección con el **navegador integrado** y leer el texto de la página.
 3. Si el navegador del usuario (Chrome) no está conectado, usar el integrado; no insistir.
 4. **Fichas de ofertas del SAE**: el portal real es `saempleo.es/ags/candidaturas/lista-ofertas-publicas` (cada oferta tiene `detalle-oferta?ofertaId=...`). Las rutas antiguas de juntadeandalucia.es dan error 403 o páginas vacías. La ficha pública muestra tipo de contrato, jornada, vacantes y plazo sin necesidad de sesión; inscribirse sí exige demanda de empleo y sesión. Con Chrome conectado, abrir el enlace de la oferta desde el resumen de Andalucía Orienta (a veces se abre en pestaña nueva: pasar a ella).
-5. Si el portal oficial bloquea el acceso (por ejemplo, páginas del SAE con error 403) y exige sesión, apuntar la oferta desde el resumen de Andalucía Orienta y decir al usuario qué comprobar en la ficha oficial con su usuario o Clave.
+5. Si el portal oficial no permite el acceso (por ejemplo, páginas del SAE con error 403) o exige sesión del usuario, respetar esa restricción: no intentar sortearla; apuntar la oferta desde el resumen de Andalucía Orienta y decir al usuario qué comprobar en la ficha oficial con su usuario o Clave.
 6. PDFs de bases a veces no se pueden leer: decirlo y dar el enlace; no inventar jornada, plazo ni requisitos.
 7. Resultados de buscador genéricos devuelven mucho ruido (productos, tiendas): usar consultas con el nombre del organismo y el puesto.
 
