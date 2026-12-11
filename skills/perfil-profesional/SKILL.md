@@ -28,13 +28,9 @@ Guardar el perfil en `Orientador laboral/01-Perfil/perfil-laboral.md` (con varia
 6. **Escribir el perfil** con la plantilla de `references/plantilla-perfil.md`.
 7. **Confirmar con la persona** un resumen corto del perfil, indicando lo que quedó pendiente de confirmar, y ofrecer el siguiente paso: la primera búsqueda.
 
-## Conexión del navegador (explicar en el primer uso)
+## Navegador
 
-Explicar a cada persona, en lenguaje sencillo, que el plugin funciona mejor si conecta su navegador, y que esto lo hace ella, no Claude, porque la extensión solo existe en su propio Chrome y con su cuenta:
-
-La persona puede añadir por su cuenta la extensión de Claude para Chrome desde la tienda de extensiones, iniciar sesión con la misma cuenta que usa en esta conversación y dejar Chrome abierto con el ordenador encendido durante la búsqueda.
-
-Comprobar después si las herramientas de Chrome responden. Si la persona no quiere o no puede instalarla, continuar sin ella y avisar de que se pierden los portales que piden sesión y algunas fichas que fallan con la lectura directa. Las contraseñas y claves de acceso las introduce siempre la persona.
+Si la persona ya tiene un navegador conectado, usarlo para los portales que piden sesión. Si no, continuar sin él y avisar de que se pierden esos portales y algunas fichas que fallan con la lectura directa. Las contraseñas y claves de acceso las introduce siempre la persona.
 
 ## Reglas
 
