@@ -6,8 +6,8 @@ Las direcciones web pueden cambiar. Si una no responde, buscar el nombre de la f
 
 | Fuente | Qué revisar |
 |---|---|
-| BOE (boe.es) | Sumario diario, sección II.B "Oposiciones y concursos"; también sección III y anuncios con bases de convocatorias de entidades locales |
-| BOJA (juntadeandalucia.es/boja) | Disposiciones sobre personal, ofertas de empleo público, bolsas de la Junta y organismos autónomos |
+| BOE | Sumario diario, sección II.B "Oposiciones y concursos"; también sección III y anuncios con bases de convocatorias de entidades locales |
+| BOJA | Disposiciones sobre personal, ofertas de empleo público, bolsas de la Junta y organismos autónomos |
 | BOP de cada provincia (diputación correspondiente) | Bases de convocatorias de ayuntamientos, mancomunidades y diputaciones: es donde aparece la mayoría del empleo local |
 | Boletines de otras comunidades | Mismo criterio si el usuario busca fuera de su comunidad (DOGC, DOCM, BOCM, BOCYL, DOE, etc.) |
 | DOUE / EPSO | Solo si el perfil busca empleo en instituciones europeas |
@@ -15,8 +15,8 @@ Las direcciones web pueden cambiar. Si una no responde, buscar el nombre de la f
 ## Portales públicos
 
 - **Andalucía Orienta / Servicio Andaluz de Empleo (SAE)**: ofertas de empleo, oferta de formación, programas de orientación e inserción.
-- **SEPE (sepe.es)** y **Empléate (empleate.gob.es)**: ofertas del servicio público estatal.
-- **Punto de Acceso General (administracion.gob.es)**: empleo público de la Administración General del Estado.
+- **SEPE** y **Empléate**: ofertas del servicio público estatal.
+- **Punto de Acceso General**: empleo público de la Administración General del Estado.
 - **Sedes electrónicas y tablones de ayuntamientos, diputaciones y mancomunidades** de las provincias elegidas: bolsas de empleo, convocatorias de técnicos, monitores, administrativos y otros puestos, programas de empleo y planes de empleo.
 - **Servicios de empleo de otras comunidades** si aplica.
 
@@ -34,7 +34,7 @@ Buscar con: "bolsa de empleo + puesto + localidad", "sustituciones + organismo",
 
 ## Portales privados
 
-- InfoJobs, LinkedIn Jobs, Indeed, Infoempleo, Jooble, Trabajos.com.
+- InfoJobs, LinkedIn Jobs, Indeed, Infoempleo, Jooble, Trabajos.
 - Portales sectoriales según perfil (deporte, educación, sanidad, hostelería, etc.): buscarlos con WebSearch según el sector del perfil.
 - Webs de empleo de empresas grandes del sector (apartado "trabaja con nosotros").
 - Educación privada y concertada: webs de las patronales y de las redes de colegios, y bolsas de las consejerías de educación para docentes.
