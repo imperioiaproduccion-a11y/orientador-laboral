@@ -40,7 +40,7 @@ Trabajar dentro de `Orientador laboral` de la carpeta conectada (ver skill `perf
 
 En cada búsqueda y en cada informe del día, sin que el usuario lo pida, aplicar los parámetros del perfil (puestos, provincias, radio, jornada, tipo de acceso, exclusiones) a:
 
-- El resumen diario del SAE (Andalucía Orienta) y las fichas de `saempleo.es` de las ofertas que puedan encajar, si la persona busca en Andalucía; para otras comunidades, su servicio público de empleo.
+- El resumen diario del SAE (Andalucía Orienta) y las fichas del portal de empleo del SAE de las ofertas que puedan encajar, si la persona busca en Andalucía; para otras comunidades, su servicio público de empleo.
 - BOE (sumario del día, II.B), BOJA y los BOP de las provincias elegidas.
 - Ayuntamientos, diputaciones, mancomunidades, consorcios y programas locales (lista de `references/aprendizajes.md`).
 - Portales privados del sector.
@@ -49,7 +49,7 @@ Abrir la ficha de cada oferta que parezca compatible antes de clasificarla; no c
 
 ## Navegador (Chrome)
 
-Al empezar, comprobar si las herramientas de Chrome están conectadas (tabs_context_mcp). Si lo están, usarlas para portales que exigen sesión o que fallan con la lectura directa. Si no lo están, seguir con las demás herramientas y decir en el informe qué quedó sin consultar por ello. Ver `perfil-profesional` para cómo explicar la conexión a quien lo use.
+Al empezar, comprobar si las herramientas de Chrome están conectadas. Si lo están, usarlas para portales que exigen sesión o que fallan con la lectura directa. Si no lo están, seguir con las demás herramientas y decir en el informe qué quedó sin consultar por ello. Ver `perfil-profesional` para cómo explicar la conexión a quien lo use.
 
 ## Cobertura y aprendizaje
 
