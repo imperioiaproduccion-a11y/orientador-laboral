@@ -29,7 +29,7 @@ Todo se guarda en `Orientador laboral`, dentro de la carpeta que conectes: `01-P
 
 ## Límites
 
-- Ningún rastreo cubre toda la red. Algunos portales exigen sesión o bloquean la lectura automática; el informe indica siempre qué fuentes no se pudieron consultar.
+- Ningún rastreo cubre toda la red. Algunos portales exigen sesión o no permiten la lectura automática; el plugin respeta esas restricciones y el informe indica siempre qué fuentes no se pudieron consultar.
 - El plugin nunca se inscribe en ofertas, paga tasas ni envía tu currículum sin tu confirmación.
 - Las guías orientan y no sustituyen a las bases oficiales ni al asesoramiento jurídico: comprueba siempre las bases antes de presentar una solicitud.
 
