@@ -20,7 +20,7 @@ Guardar el perfil en `Orientador laboral/01-Perfil/perfil-laboral.md` (con varia
 
 ## Pasos
 
-1. **Localizar la documentación.** Pedir que conecte la carpeta con su currículum, títulos, certificados, vida laboral y contratos. Si hay herramientas de dispositivo (`mcp__remote-devices__*`), listar la carpeta y leer los archivos con las herramientas del dispositivo (texto de PDF, Word y, si hace falta, OCR para escaneos). Si no hay acceso, pedir que adjunte los documentos u ofrecer una entrevista guiada con las mismas preguntas.
+1. **Localizar la documentación.** Pedir que conecte la carpeta con su currículum, títulos, certificados, vida laboral y contratos. Si hay herramientas para acceder a los archivos del dispositivo, listar la carpeta y leer los archivos con las herramientas del dispositivo (texto de PDF, Word y, si hace falta, OCR para escaneos). Si no hay acceso, pedir que adjunte los documentos u ofrecer una entrevista guiada con las mismas preguntas.
 2. **Leer todo antes de preguntar.** Extraer: titulaciones oficiales y su nivel (grupo A1/A2/C1/C2, nivel MECES), formación complementaria con horas, entidad y fecha, carnés y certificaciones propios del sector, experiencia con fechas, entidad y tipo de contrato, años de servicios en administración pública, residencia (solo municipio), y candidaturas ya presentadas si hay justificantes de registro. Ignorar documentos de identidad y no copiar sus datos.
 3. **Hacer las preguntas de arranque, personalizadas.** Usar AskUserQuestion en una sola tanda de hasta cuatro preguntas, con las opciones construidas a partir de lo leído (por ejemplo, las zonas que salen de su residencia y de los sitios donde ya se ha presentado). El banco de preguntas y cómo adaptarlo está en `references/preguntas-iniciales.md`. Si la persona responde con texto libre, respetarlo literalmente.
 4. **Resolver dudas de la documentación** con una segunda tanda corta solo si hace falta: fechas que no cuadran, títulos "en curso", periodos sin documentar, candidaturas sin justificante.
@@ -32,9 +32,7 @@ Guardar el perfil en `Orientador laboral/01-Perfil/perfil-laboral.md` (con varia
 
 Explicar a cada persona, en lenguaje sencillo, que el plugin funciona mejor si conecta su navegador, y que esto lo hace ella, no Claude, porque la extensión solo existe en su propio Chrome y con su cuenta:
 
-1. Abrir Chrome en su ordenador y buscar la extensión de Claude para Chrome en la tienda de extensiones y añadirla.
-2. Iniciar sesión en la extensión con la misma cuenta de Claude (y la misma organización, si tiene varias) que usa en esta conversación.
-3. Reiniciar Chrome si es la primera vez, y dejarlo abierto con el ordenador encendido durante la búsqueda.
+La persona puede añadir por su cuenta la extensión de Claude para Chrome desde la tienda de extensiones, iniciar sesión con la misma cuenta que usa en esta conversación y dejar Chrome abierto con el ordenador encendido durante la búsqueda.
 
 Comprobar después si las herramientas de Chrome responden. Si la persona no quiere o no puede instalarla, continuar sin ella y avisar de que se pierden los portales que piden sesión y algunas fichas que fallan con la lectura directa. Las contraseñas y claves de acceso las introduce siempre la persona.
 
