@@ -2,9 +2,8 @@
 
 Escribir `perfil-laboral.md` con estas secciones, en este orden. Omitir las que no apliquen. Marcar «pendiente de confirmar» lo dudoso.
 
-```
-# Perfil laboral: <nombre y apellidos>
-Creado el <fecha> a partir de <carpeta/documentos>. Última actualización: <fecha>.
+Perfil laboral: nombre y apellidos
+Creado el (fecha) a partir de (carpeta o documentos). Última actualización: (fecha).
 
 ## Datos básicos
 Municipio de residencia, permisos de conducir, vehículo, situación laboral actual y tipo de contrato, años de alta en la Seguridad Social (si consta).
@@ -41,4 +40,3 @@ Boletines, portales y webs relevantes para su zona y su sector.
 
 ## Pendiente de confirmar
 Lista de dudas abiertas.
-```
