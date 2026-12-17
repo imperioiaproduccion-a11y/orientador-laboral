@@ -25,10 +25,11 @@ Todo se guarda en `Orientador laboral`, dentro de la carpeta que conectes: `01-P
 2. "Busca empleo compatible en mi provincia" para una búsqueda puntual.
 3. "¿Cómo me inscribo en esta bolsa?" para el paso a paso de una oferta.
 4. "¿Qué formación me falta para optar a más ofertas?" para el plan formativo.
-5. "Prográmame el informe diario de empleo" para recibirlo cada mañana.
+5. "Prográmame el informe diario de empleo" para recibirlo cada mañana laborable (si el ordenador está encendido con la app abierta).
 
 ## Límites
 
+- El informe diario se genera en días laborables y solo si el ordenador está encendido con la aplicación abierta. Si algún día no se ejecuta, la siguiente ejecución revisa también los días perdidos (hasta 30). El informe se guarda en tu carpeta: el plugin no envía avisos al móvil por sí solo.
 - Ningún rastreo cubre toda la red. Algunos portales exigen sesión o no permiten la lectura automática; el plugin respeta esas restricciones y el informe indica siempre qué fuentes no se pudieron consultar.
 - El plugin nunca se inscribe en ofertas, paga tasas ni envía tu currículum sin tu confirmación.
 - Las guías orientan y no sustituyen a las bases oficiales ni al asesoramiento jurídico: comprueba siempre las bases antes de presentar una solicitud.
@@ -41,7 +42,7 @@ Para leer portales que piden sesión y fichas que no se abren con la lectura dir
 
 ## Instalación
 
-Requiere Claude Desktop con Cowork, disponible en los planes de pago de Claude. Añade el plugin desde Personalizar > Plugins, o carga el archivo `.plugin` de la última versión. Cada persona usa su propia cuenta y su propia carpeta de trabajo.
+Requiere un plan de pago de Claude (Pro, Max, Team o Enterprise); el plan gratuito no admite plugins. Añade el plugin desde el menú de plugins de la aplicación de Claude o carga el archivo `.plugin` de la última versión. Las búsquedas, las guías y el plan formativo funcionan en el chat. Para que el plugin lea tu carpeta de documentos y guarde en ella los informes, y para programar el informe diario, usa la aplicación de escritorio de Claude con la carpeta conectada. Cada persona usa su propia cuenta y su propia carpeta de trabajo.
 
 ## Privacidad
 
