@@ -25,7 +25,7 @@ Todo se guarda en `Orientador laboral`, dentro de la carpeta que conectes: `01-P
 2. "Busca empleo compatible en mi provincia" para una búsqueda puntual.
 3. "¿Cómo me inscribo en esta bolsa?" para el paso a paso de una oferta.
 4. "¿Qué formación me falta para optar a más ofertas?" para el plan formativo.
-5. "Prográmame el informe diario de empleo" para recibirlo cada mañana laborable (si el ordenador está encendido con la app abierta).
+5. "Prográmame el informe diario de empleo" para recibirlo cada mañana.
 
 ## Límites
 
@@ -42,7 +42,7 @@ Para leer portales que piden sesión y fichas que no se abren con la lectura dir
 
 ## Instalación
 
-Requiere un plan de pago de Claude (Pro, Max, Team o Enterprise); el plan gratuito no admite plugins. Añade el plugin desde el menú de plugins de la aplicación de Claude o carga el archivo `.plugin` de la última versión. Las búsquedas, las guías y el plan formativo funcionan en el chat. Para que el plugin lea tu carpeta de documentos y guarde en ella los informes, y para programar el informe diario, usa la aplicación de escritorio de Claude con la carpeta conectada. Cada persona usa su propia cuenta y su propia carpeta de trabajo.
+Requiere Claude Desktop con Cowork, disponible en los planes de pago de Claude. Añade el plugin desde Personalizar > Plugins, o carga el archivo `.plugin` de la última versión. Cada persona usa su propia cuenta y su propia carpeta de trabajo.
 
 ## Privacidad
 
