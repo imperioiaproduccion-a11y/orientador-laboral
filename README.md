@@ -29,7 +29,7 @@ Todo se guarda en `Orientador laboral`, dentro de la carpeta que conectes: `01-P
 
 ## Límites
 
-- El informe diario se genera en días laborables y solo si el ordenador está encendido con la aplicación abierta. Si algún día no se ejecuta, la siguiente ejecución revisa también los días perdidos (hasta 30). El informe se guarda en tu carpeta: el plugin no envía avisos al móvil por sí solo.
+- El informe diario se genera en días laborables y solo si el ordenador está encendido con la aplicación abierta. El informe se guarda en tu carpeta: el plugin no envía avisos al móvil por sí solo.
 - Ningún rastreo cubre toda la red. Algunos portales exigen sesión o no permiten la lectura automática; el plugin respeta esas restricciones y el informe indica siempre qué fuentes no se pudieron consultar.
 - El plugin nunca se inscribe en ofertas, paga tasas ni envía tu currículum sin tu confirmación.
 - Las guías orientan y no sustituyen a las bases oficiales ni al asesoramiento jurídico: comprueba siempre las bases antes de presentar una solicitud.
