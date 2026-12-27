@@ -10,7 +10,7 @@ Generar cada día un informe con las ofertas nuevas compatibles con el perfil, y
 ## Ejecución del informe
 
 1. Leer `Orientador laboral/01-Perfil/perfil-laboral.md` y `Orientador laboral/03-Ofertas y candidaturas/ofertas-vistas.md`. Si el perfil no existe, informarlo en el resultado y no inventar uno.
-2. Ejecutar la búsqueda siguiendo la skill `buscar-empleo`, limitando el rastreo a lo publicado desde la última ejecución (por defecto, las últimas 24 horas; tras un fin de semana, 72 horas).
+2. Ejecutar la búsqueda siguiendo la skill `buscar-empleo`, limitando el rastreo a lo publicado desde la última ejecución. Para saber cuándo fue, mirar la fecha del informe más reciente de la carpeta `04-Informes diarios`; si no hay ninguno, usar las últimas 24 horas, o 72 tras un fin de semana. Si faltan días laborables desde ese informe, cubrirlos todos en el informe de hoy, hasta un máximo de 30 días, e indicar en el titular "informe de recuperación" con el primer y el último día cubiertos. Si el hueco supera 30 días, avisarlo en el informe.
 3. Comparar con `ofertas-vistas.md` y quedarse solo con lo nuevo. Mostrar aparte, bajo "Plazos que cierran pronto", las ofertas ya vistas cuyo plazo venza en los próximos 5 días.
 4. Añadir las ofertas nuevas a `03-Ofertas y candidaturas/ofertas-vistas.md` (fecha, organismo, puesto, enlace, etiqueta, plazo). Si el archivo supera las 500 líneas, resumir las entradas con plazo vencido hace más de 60 días.
 5. Escribir el informe en `Orientador laboral/04-Informes diarios/informe-empleo-AAAA-MM-DD.md` y presentar un resumen corto en el resultado.
@@ -23,7 +23,7 @@ Generar cada día un informe con las ofertas nuevas compatibles con el perfil, y
 - Plazos que cierran pronto.
 - Para cada oferta "Encaja", una línea de "primer paso" (qué hacer hoy para inscribirse) con enlace a la guía de `guia-inscripcion`.
 - Una vez por semana, una línea con la formación más rentable detectada (`plan-formativo`).
-- Fuentes no consultadas hoy y motivo.
+- Fuentes no consultadas hoy y motivo, y cuáles conviene reintentar en la siguiente ejecución.
 - Si no hay nada nuevo, decirlo en una línea. No rellenar con ofertas poco compatibles.
 
 ## Programar la ejecución diaria
